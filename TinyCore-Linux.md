@@ -1,18 +1,12 @@
 ### Install TinyCore Linux:
-* http://tinycorelinux.net/7.x/armv6/releases/RPi/README
+* http://tinycorelinux.net/6.x/armv6/releases/RPi/README
+* http://distro.ibiblio.org/tinycorelinux/6.x/armv6/release/6.0/piCore-6.0.zip
 * http://tinycorelinux.net/corebook.pdf
 
-### Add wifi support:
+### Add wifi support (if needed):
 * http://tinycorelinux.net/dCore/armv7/GK802/README-wifi.txt
 
-### Install dependencies
-Use tce-ab to install apache2, apache2-mod-php5..
-* tce-load -wi apache2.4.tcz
-* tce-load -wi apache2.4-mod-php5.tcz
-
-
-### Patch the kernel
-mount /mnt/mmcblk0p1
-cp kernel/w1-gpio-overlay.dtb /mnt/mmcblk0p1/overlays
+### Run the installer
+* cd /opt/ghpi ; sudo ./tinycore-install.sh
 
 ### Voila?
