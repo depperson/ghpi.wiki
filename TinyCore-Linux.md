@@ -1,6 +1,5 @@
-### Install TinyCore Linux:
+### Install TinyCore piCore 6.1 SSH:
 * http://tinycorelinux.net/6.x/armv6/releases/RPi/README
-* http://distro.ibiblio.org/tinycorelinux/6.x/armv6/release/6.0/piCore-6.0.zip
 * http://tinycorelinux.net/corebook.pdf
 
 ### Add wifi support (if needed):
