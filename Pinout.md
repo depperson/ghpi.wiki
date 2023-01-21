@@ -1,8 +1,8 @@
 RPi Pinout
 
-| GPIO# | Function |
-| ----- | -------- |
-| 4  | 1-wire bus #1 |
-| 22 | 1-wire bus #2 |
-| 23 | 1-wire bus #3 |
-| 24 | 1-wire bus #4 |
+| Header pin | GPIO# | Function |
+| ---------- | ----- | -------- |
+| 7  | 4  | 1-wire bus #1 |
+| 15 | 22 | 1-wire bus #2 |
+| 16 | 23 | 1-wire bus #3 |
+| 18 | 24 | 1-wire bus #4 |
